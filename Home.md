@@ -1,1 +1,1 @@
-Welcome to the holo-gridgen wiki!
+[Meeting minutes](https://github.com/pygridgen/holo-gridgen/wiki/Meeting-Minutes)
